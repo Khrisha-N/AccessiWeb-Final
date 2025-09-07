@@ -1,0 +1,1 @@
+export const API_KEY = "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";

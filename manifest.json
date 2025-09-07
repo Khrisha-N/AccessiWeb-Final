@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AccessiWeb",
+  "version": "1.0",
+  "description": "A browser extension to improve web accessibility for all users.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "type": "module"
+    }
+  ],
+  "host_permissions": [
+    "https://translate.google.com/*"
+  ]
+}
